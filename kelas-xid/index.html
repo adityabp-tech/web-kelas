@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas XI-D - Website Resmi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>XI-D</h2>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Beranda</a>
+                <a href="#profil" class="nav-link">Profil Kelas</a>
+                <a href="#siswa" class="nav-link">Daftar Siswa</a>
+                <a href="#struktur" class="nav-link">Struktur Kelas</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
+                <a href="#jadwal" class="nav-link">Jadwal</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Kelas XI-D</h1>
+            <p class="hero-subtitle" data-aos="fade-up" style="animation-delay: 0.2s">Angkatan 2026/2027 – 40 Siswa</p>
+            <div class="hero-divider" data-aos="fade-up" style="animation-delay: 0.4s"></div>
+            <p class="hero-motto" data-aos="fade-up" style="animation-delay: 0.6s">✨ "Bersama Tumbuh, Bersama Bersinar" ✨</p>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- ===== PROFIL KELAS SECTION ===== -->
+    <section id="profil" class="profil">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Profil Kelas</h2>
+            <div class="profil-grid">
+                <div class="profil-card" data-aos="fade-up">
+                    <div class="profil-icon">👨‍🏫</div>
+                    <h3>Wali Kelas</h3>
+                    <p>Ratih Dian Mayasari, S.Pd</p>
+                </div>
+                <div class="profil-card" data-aos="fade-up" style="animation-delay: 0.2s">
+                    <div class="profil-icon">👥</div>
+                    <h3>Jumlah Siswa</h3>
+                    <p>40 Siswa</p>
+                </div>
+                <div class="profil-card" data-aos="fade-up" style="animation-delay: 0.4s">
+                    <div class="profil-icon">📚</div>
+                    <h3>Ruang Kelas</h3>
+                    <p>Gedung A - Lantai 2</p>
+                </div>
+                <div class="profil-card" data-aos="fade-up" style="animation-delay: 0.6s">
+                    <div class="profil-icon">🎯</div>
+                    <h3>Motto Kelas</h3>
+                    <p>"Bersama Tumbuh, Bersama Bersinar"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DAFTAR SISWA SECTION ===== -->
+    <section id="siswa" class="siswa">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Daftar Siswa Kelas XI-D</h2>
+            
+            <!-- Search & Filter -->
+            <div class="siswa-controls" data-aos="fade-up">
+                <input type="text" id="searchInput" class="search-input" placeholder="Cari nama atau nomor absen...">
+            </div>
+
+            <!-- Siswa Grid -->
+            <div class="siswa-grid" id="siswaGrid">
+                <!-- Siswa cards akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STRUKTUR KELAS SECTION ===== -->
+    <section id="struktur" class="struktur">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Struktur Kelas</h2>
+            <div class="struktur-grid">
+                <div class="struktur-card ketua" data-aos="zoom-in">
+                    <div class="struktur-badge">KETUA</div>
+                    <div class="struktur-avatar">👑</div>
+                    <h3>Nama Ketua Kelas</h3>
+                    <p>Nomor Absen: 15</p>
+                </div>
+                <div class="struktur-card wakil" data-aos="zoom-in" style="animation-delay: 0.2s">
+                    <div class="struktur-badge">WAKIL KETUA</div>
+                    <div class="struktur-avatar">⭐</div>
+                    <h3>Nama Wakil Ketua</h3>
+                    <p>Nomor Absen: 25</p>
+                </div>
+                <div class="struktur-card sekretaris" data-aos="zoom-in" style="animation-delay: 0.4s">
+                    <div class="struktur-badge">SEKRETARIS</div>
+                    <div class="struktur-avatar">📝</div>
+                    <h3>Nama Sekretaris</h3>
+                    <p>Nomor Absen: 8</p>
+                </div>
+                <div class="struktur-card bendahara" data-aos="zoom-in" style="animation-delay: 0.6s">
+                    <div class="struktur-badge">BENDAHARA</div>
+                    <div class="struktur-avatar">💰</div>
+                    <h3>Nama Bendahara</h3>
+                    <p>Nomor Absen: 32</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALERI SECTION ===== -->
+    <section id="galeri" class="galeri">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Galeri Kelas</h2>
+            <div class="galeri-grid" id="galeriGrid">
+                <!-- Galeri items akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== JADWAL PELAJARAN SECTION ===== -->
+    <section id="jadwal" class="jadwal">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Jadwal Pelajaran Mingguan</h2>
+            <div class="jadwal-wrapper" data-aos="fade-up">
+                <table class="jadwal-table">
+                    <thead>
+                        <tr>
+                            <th>Jam</th>
+                            <th class="monday">Senin</th>
+                            <th class="tuesday">Selasa</th>
+                            <th class="wednesday">Rabu</th>
+                            <th class="thursday">Kamis</th>
+                            <th class="friday">Jumat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="jam">Jam 1-2</td>
+                            <td class="agama">Upacara Bendera dan Pembinaan<br><small style="font-size: 0.8em; opacity: 0.8;">-</small></td>
+                            <td class="agama">Pend. Agama Islam<br><small style="font-size: 0.8em; opacity: 0.8;">Dini Mayangsari, S.Pd.I</small></td>
+                            <td class="pkn">Pendidikan Pancasila<br><small style="font-size: 0.8em; opacity: 0.8;">Ratih Dian Mayasari, S.Pd</small></td>
+                            <td class="kimia">Kimia<br><small style="font-size: 0.8em; opacity: 0.8;">Titik Rohmiati, S.Pd</small></td>
+                            <td class="agama">BK & Kegiatan Takmir<br><small style="font-size: 0.8em; opacity: 0.8;">Indra Widyastika H, S.Kom</small></td>
+                        </tr>
+                        <tr>
+                            <td class="jam">Jam 3-4</td>
+                            <td class="bahasa-inggris">B. Inggris<br><small style="font-size: 0.8em; opacity: 0.8;">Widyaningtyas, S.Pd / Endah</small></td>
+                            <td class="kimia">Kimia<br><small style="font-size: 0.8em; opacity: 0.8;">Titik Rohmiati, S.Pd</small></td>
+                            <td class="sejarah">Sejarah<br><small style="font-size: 0.8em; opacity: 0.8;">Mugito, S.Pd</small></td>
+                            <td class="seni">Seni Budaya<br><small style="font-size: 0.8em; opacity: 0.8;">Tri Asri Rahmananto, S.Pd</small></td>
+                            <td class="istirahat">-<br><small style="font-size: 0.8em; opacity: 0.8;">-</small></td>
+                        </tr>
+                        <tr>
+                            <td class="jam">Jam 5-6</td>
+                            <td class="bahasa-indonesia">Bahasa Jawa<br><small style="font-size: 0.8em; opacity: 0.8;">Bambang Santoko, M.Pd</small></td>
+                            <td class="fisika">Fisika<br><small style="font-size: 0.8em; opacity: 0.8;">Efitra Nindy Frima Yonansa, S.Pd</small></td>
+                            <td class="sosiologi">Prakarya & Kewirausahaan<br><small style="font-size: 0.8em; opacity: 0.8;">Richa Yusticea S, S.E, S.Pd</small></td>
+                            <td class="olahraga">Penjaskes<br><small style="font-size: 0.8em; opacity: 0.8;">Dadang Efendi, S.Pd</small></td>
+                            <td class="fisika">Fisika<br><small style="font-size: 0.8em; opacity: 0.8;">Efitra Nindy Frima Yonansa, S.Pd</small></td>
+                        </tr>
+                        <tr>
+                            <td class="jam">Jam 7-8</td>
+                            <td class="matematika">Matematika<br><small style="font-size: 0.8em; opacity: 0.8;">Nur Ika Sari, S.Pd</small></td>
+                            <td class="istirahat">-<br><small style="font-size: 0.8em; opacity: 0.8;">-</small></td>
+                            <td class="bahasa-indonesia">B. Indonesia<br><small style="font-size: 0.8em; opacity: 0.8;">Dra. Putik Suciati</small></td>
+                            <td class="bahasa-indonesia">B. Indonesia<br><small style="font-size: 0.8em; opacity: 0.8;">Dra. Putik Suciati</small></td>
+                            <td class="matematika">Matematika<br><small style="font-size: 0.8em; opacity: 0.8;">Nur Ika Sari, S.Pd</small></td>
+                        </tr>
+                        <tr>
+                            <td class="jam">Jam 9-10</td>
+                            <td class="matematika">Matematika Lanjut<br><small style="font-size: 0.8em; opacity: 0.8;">Enny Tri Rahayu, S.Pd</small></td>
+                            <td class="biologi">Biologi<br><small style="font-size: 0.8em; opacity: 0.8;">Tri Yuliandriana, S.Pd</small></td>
+                            <td class="matematika">Matematika Lanjut<br><small style="font-size: 0.8em; opacity: 0.8;">Enny Tri Rahayu, S.Pd</small></td>
+                            <td class="biologi">Biologi<br><small style="font-size: 0.8em; opacity: 0.8;">Tri Yuliandriana</small></td>
+                            <td class="istirahat">-<br><small style="font-size: 0.8em; opacity: 0.8;">-</small></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; Kelas XI-D – Dibuat dengan bangga 💖</p>
+            <p>Angkatan 2026/2027 | SMAN 1 KARANGREJO</p>
+            
+            <!-- Sosial Media Links -->
+            <div class="social-media">
+                <a href="https://www.instagram.com/draconesains?igsh=MXc4OWgxZDdvNXlxZQ==" target="_blank" class="social-link instagram" title="Instagram">
+                    <span>📷</span> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@draconesains_?_r=1&_t=ZS-93UU1tPUhMI" target="_blank" class="social-link tiktok" title="TikTok">
+                    <span>🎵</span> TikTok
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
